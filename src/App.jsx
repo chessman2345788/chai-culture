@@ -70,51 +70,73 @@ function App() {
       </div>
 
       <div className={`landing-page ${loading ? 'hidden' : 'visible'}`}>
-        <div className="overlay"></div>
         
-        <header className="header">
-          <div className="logo-container">
-             <span className="logo-text">Chai Culture</span>
-          </div>
-        </header>
+        {/* Left Content Side */}
+        <section className="side-content">
+          <header className="header-mobile">
+            <span className="logo-text">Chai Culture</span>
+          </header>
 
-        <main className="main-content">
-          <div className="hero-section">
-            <div className="badge">Launching Soon</div>
-            <h1 className="hero-title">Brew the Royal Tradition</h1>
+          <div className="content-wrapper">
+            <div className="brand-tag">Premium Instant Chai</div>
+            <h1 className="hero-title">
+              Brew the <br />
+              <span className="highlight-text">Royal Tradition</span>
+            </h1>
             <p className="hero-description">
-              Experience the authentic taste of royal Indian households. 
-              Premium instant chai, crafted for the modern connoisseur.
+              An ancient legacy, reimagined for the modern connoisseur. 
+              Savor the warmth of authentic Indian spices in seconds.
             </p>
 
             <form className="signup-form" onSubmit={handleSubmit}>
               {!submitted ? (
-                <>
+                <div className="input-group">
                   <input 
                     type="email" 
-                    placeholder="Enter your email address" 
+                    placeholder="Enter your email" 
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     required
                     className="email-input"
                   />
-                  <button type="submit" className="cta-button">Notify Me</button>
-                </>
+                  <button type="submit" className="cta-button">
+                    <span className="arrow-icon">→</span>
+                  </button>
+                </div>
               ) : (
-                <div className="success-message">Thank you! You're on the list.</div>
+                <div className="success-message">Welcome to the inner circle.</div>
               )}
             </form>
-          </div>
-        </main>
 
-        <footer className="footer">
-          <div className="social-links">
-            <a href="#" aria-label="Instagram"><InstagramIcon /></a>
-            <a href="#" aria-label="Facebook"><FacebookIcon /></a>
-            <a href="#" aria-label="Share"><ShareIcon /></a>
+            <footer className="footer-content">
+              <div className="social-links">
+                <a href="#" aria-label="Instagram"><InstagramIcon /></a>
+                <a href="#" aria-label="Facebook"><FacebookIcon /></a>
+                <a href="#" aria-label="Share"><ShareIcon /></a>
+              </div>
+              <p className="copyright">&copy; {new Date().getFullYear()} Chai Culture</p>
+            </footer>
           </div>
-          <p className="copyright">&copy; {new Date().getFullYear()} Chai Culture. All rights reserved.</p>
-        </footer>
+        </section>
+
+        {/* Right Visual Side */}
+        <section className="side-visual">
+          <div className="visual-overlay"></div>
+          <div className="floating-logo">
+             <svg width="300" height="300" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="0.5" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                <line x1="6" y1="1" x2="6" y2="4"></line>
+                <line x1="10" y1="1" x2="10" y2="4"></line>
+                <line x1="14" y1="1" x2="14" y2="4"></line>
+             </svg>
+          </div>
+          <div className="launch-date-badge">
+             <span className="label">Launching</span>
+             <span className="season">Soon</span>
+          </div>
+        </section>
+
       </div>
     </>
   )
