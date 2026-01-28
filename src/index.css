@@ -1,0 +1,49 @@
+:root {
+  --color-royal-gold: #FDB44E;
+  --color-royal-gold-hover: #faa320;
+  --color-deep-brown: #2A0A10;
+  --color-cream: #FAF3E0;
+  --color-cream-light: #FFFBF0;
+  --color-text-primary: #2A0A10;
+  --color-text-secondary: #5C1A24;
+  
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Inter', sans-serif;
+  
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 4rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-deep-brown);
+  color: var(--color-cream);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--color-royal-gold);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+input {
+  font-family: inherit;
+}

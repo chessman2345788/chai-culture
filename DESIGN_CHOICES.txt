@@ -1,0 +1,3 @@
+DESIGN CHOICES:
+
+I wanted to make sure the brand felt distinctive, so instead of just using a standard brown, I went with a deeper "Mahogany" shade (#2A0A10) because it felt much richer and more premium to me. I paired it with a bright Marigold yellow (#FDB44E) to add a pop of energy that feels authentically Indian, like marigold flowers at a celebration. I spent a lot of time on the splash screen animation because I wanted the user to feel that sense of "brewing" anticipation before they even see the content.
